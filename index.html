@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>WEATHER APP</title>
+</head>
+<body>
+    <div class="weather-container">
+        <div class="weather-display hidden">
+    <h1 id="city-name"></h1>
+
+    <div class="main-info">
+        <span id="temp"></span>
+        <div class="condition">
+            <img id="weather-icon" src="" alt="">
+            <span id="description"></span>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="details">
+        <div class="details-left">
+            <p>Humidity: <span id="humidity"></span>%</p>
+            <p>Wind: <span id="wind"></span> m/s</p>
+            <p>Gusts: <span id="gusts"></span> m/s</p>
+        </div>
+        <div class="details-right">
+            <p>Feels Like: <span id="feels-like"></span>° C</p>
+            <div class="compass">
+                <div class="compass-arrow" id="wind-arrow"></div>
+            </div>
+        </div>
+    </div>
+</div>
+        <div id="city-select">
+            <div class="input">
+                <label for="city">Select a city:</label>
+                <input type="text" id="city" name="city" placeholder="Enter city name...">
+            </div>
+            <button id="get-weather">Get Weather</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
